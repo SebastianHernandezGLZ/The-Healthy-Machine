@@ -1,0 +1,46 @@
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  color: #e8edf3;
+  background: #101b2b;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --color-background: #101b2b;
+  --color-surface: #19283b;
+  --color-surface-light: #22344a;
+  --color-primary: #42d6a4;
+  --color-text: #e8edf3;
+  --color-muted: #91a0b3;
+  --color-border: #2b3b50;
+  --color-warning: #f5b942;
+  --color-danger: #ef6461;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
