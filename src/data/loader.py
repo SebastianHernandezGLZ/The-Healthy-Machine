@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd 
 
 
-
+# Obtiene la ruta absoluta de la carpeta raíz del proyecto (sube 2 niveles desde este archivo)
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DATA_PATH = (
     PROJECT_ROOT / "data" / "raw" / "ai4i2020.csv"
