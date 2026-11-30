@@ -1,0 +1,2 @@
+model_name,accuracy,precision,recall,f1_score,roc_auc
+xgboost,0.99,0.95,0.8,0.87,0.98
