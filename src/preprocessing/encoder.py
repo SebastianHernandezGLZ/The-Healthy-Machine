@@ -65,8 +65,8 @@ def create_encoder() -> OneHotEncoder:
     """Create a OneHotEncoder with a stable output schema."""
     return OneHotEncoder(
         categories=[TYPE_CATEGORIES],
-        handle_unknown="ignore",
-        sparse_output=False,
+        handle_unknown="ignore",   # Define qué hacer si al transformar datos nuevos aparece una categoría que no está en TYPE_CATEGORIES. Con "ignore", no lanza error: deja en 0 todas las columnas de esa variable para esa fila.
+        sparse_output=False,   # Pide que el resultado sea un arreglo denso normal (tipo numpy.ndarray) en lugar de una matriz dispersa (sparse matrix). Facilita inspeccionar los valores o pasarlos directo a DataFrame y otras funciones.
         dtype=int,
     )
 

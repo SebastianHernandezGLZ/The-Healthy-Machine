@@ -44,7 +44,7 @@ class ModelFactory:
             ) from exc
 
         try:
-            model = model_class(**kwargs)
+            model = model_class(**kwargs)   # **kwargs (keyword arguments) permite que una función acepte una cantidad variable de argumentos nombrados (pares clave=valor) que no estaban listados explícitamente en su firma.
 
         except (TypeError, ValueError) as exc:
             raise ModelCreationError(

@@ -35,7 +35,7 @@ class ModelManager:
                 "Failed to initialize the active model."
             ) from exc
 
-    @property
+    @property   # Es un decorador que permite acceder a un método de una clase como si fuera un atributo normal (sin escribir paréntesis ()), ejecutando código por debajo cada vez que lees ese valor.
     def active_model(self) -> BaseModel:
         """Return the currently active model."""
         return self._active_model

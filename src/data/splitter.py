@@ -69,8 +69,7 @@ def split_dataset(
         )
     except ValueError as exc:
         raise DataSplittingError(
-            "Unable to split the dataset. Check the target class distribution "
-            "and the requested test_size."
+            "Unable to split the dataset. Check the target class distribution and the requested test_size."
         ) from exc
 
 

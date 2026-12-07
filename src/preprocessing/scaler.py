@@ -3,6 +3,8 @@
 
 """Numerical feature scaling utilities."""
 
+# En StandardScaler: fit calcula la media y la desviación estándar de cada columna; transform resta esa media y divide entre esa desviación estándar.
+# Media 0 y desviación estándar 1 no son una meta mágica, sino una regla cómoda para centrar los datos en su promedio y medir las distancias en "pasos" iguales sin importar las unidades originales.
 
 import numpy as np
 import pandas as pd
@@ -113,7 +115,7 @@ def transform_with_scaler(
 
     result = X.copy()
 
-    # Replace each scaled column with a float Series.
+    # Recorre tus columnas numéricas y reemplaza cada columna en result por su versión escalada, asegurando que conserve los índices originales y sea de tipo flotante de 64 bits
     for index, column in enumerate(NUMERICAL_COLUMNS):
         result[column] = pd.Series(
             scaled_values[:, index],

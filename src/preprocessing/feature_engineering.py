@@ -126,6 +126,7 @@ def engineer_features(df: pd.DataFrame) -> pd.DataFrame:
     )
 
 
+    # Potencia mecánica rotacional
     result["Power [W]"] = (
         result[TORQUE_COLUMN] * angular_velocity
     )

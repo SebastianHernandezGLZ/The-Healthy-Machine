@@ -4,6 +4,7 @@
 import numpy as np
 import pandas as pd
 
+# ColumnTransformer (de scikit-learn) sirve para aplicar distintas transformaciones a diferentes columnas de una tabla en un solo paso y luego unir los resultados en una sola matriz o DataFrame.
 from sklearn.compose import ColumnTransformer  # Import ColumnTransformer to apply different transformers to columns
 from sklearn.exceptions import NotFittedError  # Exception raised if a scikit-learn model/pipeline isn't fitted
 
